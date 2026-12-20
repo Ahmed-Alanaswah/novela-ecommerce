@@ -1,0 +1,24 @@
+# npm audit after Phase 1 (2026-12-19)
+{"info":0,"low":0,"moderate":15,"high":2,"critical":3,"total":20}
+moderate  @typescript-eslint/eslint-plugin (direct)
+moderate  @typescript-eslint/parser (direct)
+moderate  @typescript-eslint/type-utils 
+moderate  @typescript-eslint/typescript-estree 
+moderate  @typescript-eslint/utils 
+moderate  @vitejs/plugin-react (direct)
+moderate  @vitest/mocker 
+moderate  esbuild 
+moderate  eslint (direct)
+moderate  file-entry-cache 
+moderate  flat-cache 
+moderate  glob 
+moderate  minimatch 
+high      react-router 
+moderate  react-router-dom (direct)
+moderate  rimraf 
+critical  tinypool 
+critical  vite (direct)
+critical  vitest (direct)
+high      zod (direct)
+## --omit=dev
+{"info":0,"low":0,"moderate":1,"high":2,"critical":0,"total":3}

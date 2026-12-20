@@ -1,0 +1,57 @@
+## frontend npm audit (baseline)
+{"info":0,"low":1,"moderate":16,"high":15,"critical":3,"total":35}
+low       @babel/core 
+moderate  @babel/helpers 
+moderate  @babel/runtime 
+high      @remix-run/router 
+moderate  @typescript-eslint/eslint-plugin (direct)
+moderate  @typescript-eslint/parser (direct)
+moderate  @typescript-eslint/type-utils 
+moderate  @typescript-eslint/utils 
+moderate  ajv 
+high      axios (direct)
+high      brace-expansion 
+high      browserslist 
+critical  cross-spawn 
+moderate  esbuild 
+moderate  eslint (direct)
+moderate  file-entry-cache 
+moderate  flat-cache 
+high      flatted 
+moderate  follow-redirects 
+critical  form-data 
+moderate  glob 
+high      js-yaml 
+moderate  micromatch 
+high      minimatch 
+high      nanoid 
+high      picomatch 
+high      postcss 
+high      react-router 
+high      react-router-dom (direct)
+moderate  rimraf 
+high      rollup 
+moderate  semver 
+high      source-map-js 
+critical  vite (direct)
+high      zod (direct)
+
+## backend-ecommerce npm audit (baseline)
+{"info":0,"low":4,"moderate":4,"high":8,"critical":1,"total":17}
+high      body-parser 
+high      compression 
+low       cookie 
+high      express 
+moderate  json-server-auth (direct)
+high      jsonwebtoken 
+high      jws 
+high      lodash 
+moderate  morgan 
+high      nanoid 
+low       on-headers 
+high      path-to-regexp 
+critical  proxy-addr 
+moderate  qs 
+moderate  semver 
+low       send 
+low       serve-static 

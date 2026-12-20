@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NOVELA — Portfolio demo store</title>
+    <meta
+      name="description"
+      content="NOVELA is a bilingual (English/Arabic) e-commerce portfolio demo built with React and TypeScript. Synthetic data, no real orders or payments."
+    />
+    <meta name="theme-color" content="#f6f2ea" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      // Applies the saved theme and language before the first paint (no flash).
+      (function () {
+        var root = document.documentElement;
+        try {
+          var theme = localStorage.getItem("novela:theme");
+          var dark =
+            theme === "dark" ||
+            ((theme === null || theme === "system") &&
+              window.matchMedia("(prefers-color-scheme: dark)").matches);
+          if (dark) root.classList.add("dark");
+          root.style.colorScheme = dark ? "dark" : "light";
+          var lang = localStorage.getItem("novela:lang");
+          if (lang !== "en" && lang !== "ar") {
+            lang = (navigator.language || "en").toLowerCase().indexOf("ar") === 0 ? "ar" : "en";
+          }
+          root.lang = lang;
+          root.dir = lang === "ar" ? "rtl" : "ltr";
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <noscript>NOVELA is an interactive demo and needs JavaScript.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
